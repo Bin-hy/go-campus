@@ -6,9 +6,9 @@
 
 **Go 后端 + AI Agent 求职学习工程：从语言底层、中间件与分布式架构，一路走到 RAG / Agent 实战与面试追问链**
 
-按「原理 → 可跑练习 → 实验 → 面试收口」组织：381 篇文档 · 128 道可判练习 · 481 个测试用例 · 509 张 mermaid 图。
+按「原理 → 可跑练习 → 实验 → 面试收口」组织：389 篇文档 · 128 道可判练习 · 481 个测试用例 · 512 张 mermaid 图。
 
-[![文档](https://img.shields.io/badge/文档-381%20篇-087f5b?style=flat-square)](https://gocampus.gataccay.com)
+[![文档](https://img.shields.io/badge/文档-389%20篇-087f5b?style=flat-square)](https://gocampus.gataccay.com)
 [![练习](https://img.shields.io/badge/练习-128%20道-099268?style=flat-square)](code/README.md)
 [![测试](https://img.shields.io/badge/测试-481%20个-2f9e44?style=flat-square)](code/README.md)
 [![Go](https://img.shields.io/badge/Go-1.22%20%7C%201.25-00ADD8?style=flat-square&logo=go&logoColor=white)](code/go.mod)
@@ -58,7 +58,7 @@ cd code/backend && docker compose up -d
 
 | 板块 | 规模 | 内容 |
 | --- | --- | --- |
-| 🧭 **学习路线** | 19 篇 | [总体规划](docs/学习计划安排/总体规划.md)、[Go 语言底层原理](docs/第一阶段-知识详解/index.md)（Slice/Map/Interface 内存布局、GC、GMP、Context）、OS / 网络 / 分布式系统 |
+| 🧭 **学习路线** | 20 篇 | [总体规划](docs/学习计划安排/总体规划.md)、[第0阶段 Go 语言基础](docs/第0阶段-Go语言基础/index.md)（init/defer/零值/方法集/range）、[Go 语言底层原理](docs/第一阶段-知识详解/index.md)（Slice/Map/Interface 内存布局、GC、GMP、Context）、OS / 网络 / 分布式系统 |
 | 🏗️ **后端技术栈强化** | 80 篇 | S1 MySQL → S2 Redis → S3 Kafka → S4 微服务 → S5 高并发 → S6 Agent Backend → S7 K8s → S8 分布式 → S9 对象存储 → S10 Milvus → S11 Elasticsearch → S12 [消息队列专题（Kafka vs RabbitMQ）](docs/后端技术栈强化/12-mq/index.md) |
 | 🏛️ **架构师修炼** ⭐ | 29 篇 | [QPS 六道坎](docs/架构师修炼/01-QPS分级与架构演进地图.md)驱动的架构演进：各量级的 MySQL/Redis/Kafka/etcd 落地参数、一致性与故障兜底、15 个可复现实验、[pprof 调优实战](docs/架构师修炼/19-pprof实战/index.md) |
 | 🧱 **Go 微服务 / K8s** | 33 篇 | [微服务实战](docs/microservice-code教程/index.md)（拆分、gRPC、治理）；[K8s Code 教程](docs/k8s-code教程/index.md)（client-go → Informer → 手写 Controller / Operator） |
@@ -74,7 +74,8 @@ cd code/backend && docker compose up -d
 
 ```mermaid
 flowchart LR
-    A["① Go 语言深入<br/>语法 · 并发 · 内存 · GC"] --> B["② 计算机基础<br/>OS · 网络 · 分布式"]
+    A0["⓪ Go 语言基础<br/>init · defer · 零值 · 方法集"] --> A["① Go 语言深入<br/>语法 · 并发 · 内存 · GC"]
+    A --> B["② 计算机基础<br/>OS · 网络 · 分布式"]
     B --> C["③ AI 应用开发<br/>LLM · RAG · Agent"]
     C --> D["④ 项目实战<br/>MewCode · docs-rag · Harness"]
     D --> E["⑤ 架构师修炼<br/>QPS 演进 · 一致性 · 稳定性"]
@@ -86,6 +87,7 @@ flowchart LR
 
 | 阶段 | 主题 | 配套代码 |
 | --- | --- | --- |
+| 0 | Go 语言基础：init、defer、零值、方法集、range、错误处理 | 第0阶段 7 篇专题 + 自测清单 |
 | 一 | Go 语言深入、计算机基础 | `code/phase1/`（34 道）、`code/phase2/`（25 道） |
 | 二 | AI 应用：LLM / Prompt / RAG / Agent | `code/phase3/`、[项目实战](docs/项目实战/index.md) |
 | 三 | 后端技术栈：MySQL / Redis / Kafka / K8s / Milvus | `code/backend/`（39 道，需 Docker） |
@@ -104,7 +106,9 @@ flowchart LR
 
 ```text
 GoCampus/
-├── docs/                    # VitePress 文档站（381 篇）
+├── docs/                    # VitePress 文档站（389 篇）
+│   ├── 第0阶段-Go语言基础/    # init · defer · 零值 · 方法集 · range · 错误处理
+│   ├── 第一阶段-知识详解/     # Slice/Map/Interface · GC · GMP · Context
 │   ├── 后端技术栈强化/       # S1~S12 组件原理与面试题集
 │   ├── 架构师修炼/ ⭐        # QPS 演进 · 一致性 · 稳定性 · 15 个实验
 │   ├── 转岗大模型算法/ ⭐     # 18 个月转岗作战地图

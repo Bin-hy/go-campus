@@ -88,6 +88,7 @@ export default withMermaid(defineConfig({
         text: '学习路线',
         items: [
           { text: '总体规划', link: '/学习计划安排/总体规划' },
+          { text: '第0阶段 · Go 语言基础', link: '/学习计划安排/第0阶段-Go语言基础' },
           { text: '第一阶段 · Go 语言深入', link: '/学习计划安排/第一阶段-Go语言深入' },
           { text: '第二阶段 · 计算机基础', link: '/学习计划安排/第二阶段-计算机基础强化' },
           { text: '第三阶段 · AI 应用开发', link: '/学习计划安排/第三阶段-AI应用开发基础' },
@@ -129,6 +130,7 @@ export default withMermaid(defineConfig({
       {
         text: '知识详解',
         items: [
+          { text: 'Go 语言基础（第0阶段）', link: '/第0阶段-Go语言基础/' },
           { text: 'Go 语言底层原理（10 篇）', link: '/第一阶段-知识详解/' },
           { text: '第二阶段 · 操作系统', link: '/第二阶段-知识详解/操作系统面试详解' },
           { text: '第二阶段 · 计算机网络', link: '/第二阶段-知识详解/计算机网络面试详解' },
@@ -372,9 +374,32 @@ export default withMermaid(defineConfig({
           text: '学习计划',
           items: [
             { text: '总体规划', link: '/学习计划安排/总体规划' },
+            { text: '第0阶段：Go 语言基础', link: '/学习计划安排/第0阶段-Go语言基础' },
             { text: '第一阶段：Go 语言深入', link: '/学习计划安排/第一阶段-Go语言深入' },
             { text: '第二阶段：计算机基础强化', link: '/学习计划安排/第二阶段-计算机基础强化' },
             { text: '第三阶段：AI 应用开发基础', link: '/学习计划安排/第三阶段-AI应用开发基础' }
+          ]
+        }
+      ],
+      '/第0阶段-Go语言基础/': [
+        {
+          text: '第0阶段 · Go 语言基础',
+          items: [
+            { text: '知识点总览', link: '/第0阶段-Go语言基础/' },
+            { text: '包与初始化顺序', link: '/第0阶段-Go语言基础/01-包与初始化顺序' },
+            { text: 'defer、panic 与 recover', link: '/第0阶段-Go语言基础/02-defer-panic-recover' },
+            { text: '变量、常量与零值', link: '/第0阶段-Go语言基础/03-变量常量与零值' },
+            { text: '函数、方法与接口满足', link: '/第0阶段-Go语言基础/04-函数与方法' },
+            { text: '流程控制与 range 陷阱', link: '/第0阶段-Go语言基础/05-流程控制与range陷阱' },
+            { text: '错误处理与基础工程约定', link: '/第0阶段-Go语言基础/06-错误处理与基础工程' }
+          ]
+        },
+        {
+          text: '相关链接',
+          items: [
+            { text: '阶段学习计划', link: '/学习计划安排/第0阶段-Go语言基础' },
+            { text: '第一阶段：Go 语言深入', link: '/第一阶段-知识详解/' },
+            { text: '代码练习指南', link: '/练习指南' }
           ]
         }
       ],

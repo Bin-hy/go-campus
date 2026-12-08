@@ -115,6 +115,32 @@ export default withMermaid(defineConfig({
         ]
       },
       {
+        text: 'AI 后训练',
+        items: [
+          { text: '专栏总览 · 学习路线（先读）', link: '/AI后训练专栏/' },
+          { text: '01 · 大模型的一生', link: '/AI后训练专栏/01-大模型的一生' },
+          { text: '02 · 读懂训练的最小知识', link: '/AI后训练专栏/02-读懂训练的最小知识' },
+          { text: '03 · SFT 指令微调', link: '/AI后训练专栏/03-SFT指令微调' },
+          { text: '04 · LoRA 与 QLoRA', link: '/AI后训练专栏/04-LoRA与QLoRA' },
+          { text: '05 · 数据工程', link: '/AI后训练专栏/05-数据工程' },
+          { text: '06 · 偏好对齐', link: '/AI后训练专栏/06-偏好对齐' },
+          { text: '07 · 训练工程', link: '/AI后训练专栏/07-训练工程' },
+          { text: '08 · 评测体系', link: '/AI后训练专栏/08-评测体系' },
+          { text: '09 · 推理部署与成本', link: '/AI后训练专栏/09-推理部署与成本' },
+          { text: '10 · 企业级决策', link: '/AI后训练专栏/10-企业级决策' },
+          { text: '11 · 岗位地图与面试', link: '/AI后训练专栏/11-岗位地图与面试' },
+          { text: '12 · 实战项目', link: '/AI后训练专栏/12-实战项目' },
+          { text: '—— 进阶篇 ——', link: '/AI后训练专栏/13-注意力与反向传播手推' },
+          { text: '13 · 注意力与反向传播手推', link: '/AI后训练专栏/13-注意力与反向传播手推' },
+          { text: '14 · LoRA 的数学', link: '/AI后训练专栏/14-LoRA的数学' },
+          { text: '15 · 从 RLHF 推导 DPO', link: '/AI后训练专栏/15-从RLHF推导DPO' },
+          { text: '16 · PPO 与 GRPO', link: '/AI后训练专栏/16-PPO与GRPO' },
+          { text: '17 · Scaling Law 与预算', link: '/AI后训练专栏/17-ScalingLaw与预算' },
+          { text: '18 · Roofline 与量化', link: '/AI后训练专栏/18-Roofline与量化' },
+          { text: '19 · 面试实战', link: '/AI后训练专栏/19-面试实战' }
+        ]
+      },
+      {
         text: '多模态专栏',
         items: [
           { text: '专栏总览 · 知识地图', link: '/多模态学习专栏/' },
@@ -162,6 +188,68 @@ export default withMermaid(defineConfig({
       }
     ],
     sidebar: {
+      '/AI后训练专栏/': [
+        {
+          text: '总览',
+          items: [
+            { text: '专栏总览 · 八周路线（先读）', link: '/AI后训练专栏/' }
+          ]
+        },
+        {
+          text: 'A · 建立全局图景',
+          collapsed: false,
+          items: [
+            { text: '01 · 大模型的一生', link: '/AI后训练专栏/01-大模型的一生' },
+            { text: '02 · 读懂训练的最小知识', link: '/AI后训练专栏/02-读懂训练的最小知识' }
+          ]
+        },
+        {
+          text: 'B · 核心方法',
+          collapsed: false,
+          items: [
+            { text: '03 · SFT 指令微调', link: '/AI后训练专栏/03-SFT指令微调' },
+            { text: '04 · LoRA 与 QLoRA', link: '/AI后训练专栏/04-LoRA与QLoRA' },
+            { text: '05 · 数据工程', link: '/AI后训练专栏/05-数据工程' },
+            { text: '06 · 偏好对齐', link: '/AI后训练专栏/06-偏好对齐' }
+          ]
+        },
+        {
+          text: 'C · 工程与落地',
+          items: [
+            { text: '07 · 训练工程', link: '/AI后训练专栏/07-训练工程' },
+            { text: '08 · 评测体系', link: '/AI后训练专栏/08-评测体系' },
+            { text: '09 · 推理部署与成本', link: '/AI后训练专栏/09-推理部署与成本' },
+            { text: '10 · 企业级决策', link: '/AI后训练专栏/10-企业级决策' }
+          ]
+        },
+        {
+          text: 'D · 求职收口',
+          items: [
+            { text: '11 · 岗位地图与面试', link: '/AI后训练专栏/11-岗位地图与面试' },
+            { text: '12 · 实战项目', link: '/AI后训练专栏/12-实战项目' }
+          ]
+        },
+        {
+          text: 'E · 进阶篇（公式 + 交互）',
+          collapsed: false,
+          items: [
+            { text: '13 · 注意力与反向传播手推', link: '/AI后训练专栏/13-注意力与反向传播手推' },
+            { text: '14 · LoRA 的数学', link: '/AI后训练专栏/14-LoRA的数学' },
+            { text: '15 · 从 RLHF 推导 DPO', link: '/AI后训练专栏/15-从RLHF推导DPO' },
+            { text: '16 · PPO 与 GRPO', link: '/AI后训练专栏/16-PPO与GRPO' },
+            { text: '17 · Scaling Law 与预算', link: '/AI后训练专栏/17-ScalingLaw与预算' },
+            { text: '18 · Roofline 与量化', link: '/AI后训练专栏/18-Roofline与量化' },
+            { text: '19 · 面试实战', link: '/AI后训练专栏/19-面试实战' }
+          ]
+        },
+        {
+          text: '相关链接',
+          items: [
+            { text: '转岗大模型算法 · Transformer 原理', link: '/转岗大模型算法/04-Transformer与LLM原理手推' },
+            { text: '转岗大模型算法 · PyTorch 训练地基', link: '/转岗大模型算法/03-PyTorch与训练工程地基' }
+          ]
+        }
+      ],
       '/多模态学习专栏/': [
         {
           text: '总览',

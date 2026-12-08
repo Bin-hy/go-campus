@@ -42,6 +42,11 @@ features:
     details: RAG → Prompt → MCP → ReAct → Multi-Agent 的知识地图，配套 Agent 拆解与三个可写进简历的项目。
     link: /导师学习路径/
     linkText: 打开 Agent 路径
+  - icon: 🎛️
+    title: AI 后训练 · SFT / LoRA
+    details: 19 篇从零到进阶：SFT、LoRA/QLoRA、偏好对齐、数据工程、评测部署，外加公式推导与 5 个交互实验，直冲后训练岗位。
+    link: /AI后训练专栏/
+    linkText: 进入后训练专栏
   - icon: 🏛️
     title: 架构师修炼
     details: QPS 六道坎驱动的演进决策、真实落地参数、故障兜底与 15 个可复现实验，另有 pprof 性能取证专题。

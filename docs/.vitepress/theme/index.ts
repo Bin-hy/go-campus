@@ -7,6 +7,11 @@ import { h, onMounted, onUnmounted, watch, nextTick } from 'vue'
 import { useRoute, useData } from 'vitepress'
 import { installMermaidZoom, closeMermaidZoom } from './mermaid-zoom'
 import AnnotationNav from './AnnotationNav.vue'
+import LoraLab from './components/LoraLab.vue'
+import AttentionLab from './components/AttentionLab.vue'
+import DpoLab from './components/DpoLab.vue'
+import KvCacheLab from './components/KvCacheLab.vue'
+import ScalingLab from './components/ScalingLab.vue'
 import { annotationBridge, resetAnnotationBridge } from './annotation-bridge'
 import './custom.css'
 
@@ -64,6 +69,13 @@ async function waitForDoc(timeoutMs = 1500): Promise<boolean> {
 
 export default {
   extends: DefaultTheme,
+  enhanceApp({ app }: { app: any }) {
+    app.component('LoraLab', LoraLab)
+    app.component('AttentionLab', AttentionLab)
+    app.component('DpoLab', DpoLab)
+    app.component('KvCacheLab', KvCacheLab)
+    app.component('ScalingLab', ScalingLab)
+  },
   Layout: () => {
     return h(DefaultTheme.Layout, null, {
       'doc-after': () => h('div', { id: 'artalk-comment' }),
